@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Watch Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">⌚ Watch Store</div>
+    <nav id="navbar">
+      <a href="#home">Home</a>
+      <a href="#products">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <span class="cart-icon">🛒 <span id="cart-count">0</span></span>
+    </nav>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <h1 class="fade-in">Luxury Watches for Every Occasion</h1>
+    <p class="fade-in">Discover timeless elegance and modern style.</p>
+    <button class="fade-in" onclick="scrollToProducts()">Shop Now</button>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products" id="products">
+    <h2>Our Collection</h2>
+    <div class="product-grid">
+      <div class="product-card fade-in">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Classic Leather Watch">
+        <h3>Classic Leather Watch</h3>
+        <p>$120</p>
+        <button onclick="addToCart('Classic Leather Watch')">Add to Cart</button>
+      </div>
+      <div class="product-card fade-in">
+        <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=600" alt="Sport Chronograph">
+        <h3>Sport Chronograph</h3>
+        <p>$180</p>
+        <button onclick="addToCart('Sport Chronograph')">Add to Cart</button>
+      </div>
+      <div class="product-card fade-in">
+        <img src="https://images.unsplash.com/photo-1511376777868-611b54f68947?w=600" alt="Modern Steel Watch">
+        <h3>Modern Steel Watch</h3>
+        <p>$150</p>
+        <button onclick="addToCart('Modern Steel Watch')">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>We provide luxury watches crafted with precision and elegance. Our mission is to bring timeless designs to modern customers.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <p>© 2025 Watch Store. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
